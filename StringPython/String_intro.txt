@@ -1,0 +1,30 @@
+ String in Python:
+ ===========
+
+   One character or group of character enclosed within a single or double quotes
+
+   Example:
+
+     a="Python"
+
+     b='Python'
+
+     c="P"
+
+     d='P'
+
+     print(a,b,c,d)
+ 
+     print(type(a),type(b),type(c),type(d))
+
+ Example:
+
+    st=input("Enter the string")
+       
+      print(st) # Python
+
+   print(st[0],st[1],st[2],st[3],st[4],st[5])
+
+    for c in st:
+
+     print(c,end=" ") # P y t h o n 

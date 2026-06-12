@@ -1,0 +1,18 @@
+Nested function=>
+=================
+
+Function within a function.
+
+Example:
+   
+   def outer():
+    
+       print("Hi am outer function()");
+
+       def inner():
+      
+           print("Hi I am inner function")
+
+  f=outer()
+  
+  f()

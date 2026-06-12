@@ -1,0 +1,28 @@
+Lambda=>
+========
+
+ (1) Lambda function is a anorymous function (function which have no name).
+
+ (2) Lambda function takes multiple arguments and return single expression.
+
+ (3) "Lambda" keyword used for lambda function.
+
+   Ex.
+ 
+      """ multi line comment
+
+      def square(x):
+ 
+         return x*x;
+
+  """
+     sq=lambda x:x*x
+
+      print(sq(2))
+
+  Ex.
+
+    sum=lambda (x,y):x+y
+
+      print(sum(1,2,3))
+

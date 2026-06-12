@@ -1,0 +1,24 @@
+LEGB Rule=>
+===========
+
+The LEGB rule is a concept in python that describe the order in which python looks for a variable 
+when you use it.
+
+ LEGD stands for:
+
+(1)Local: Python frist looks for the variable, in the local scope, which refers to the function or
+    
+ method where the variable is used if the variable is found here, it well be used
+
+(2) Enclose: if the variable is not found in the local scope, python then looks in any enclosing 
+
+  scopes. There are the scope of function that are enclosing the current function . 
+  
+  This applies in nested function.
+
+(3) Global: if the variable is not found in the enclosing scope, Python then searches the global 
+
+  scope. which is the module level scope. 
+
+(4)Build: Finally if the variable is not found in the global scope, python loots is 
+  the built in scope.

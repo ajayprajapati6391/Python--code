@@ -1,0 +1,149 @@
+Pandas=>
+========
+
+(1) Pandas is a widely open-source libray in Python designed for data manipulation and analysis
+
+  => Data analysis is the science of analyzing raw data in order to make conculision that information 
+
+(2) The name of pandas was created by "Wes Mckinney" in 2008.
+
+(3) It provides powerful tools to work with structured data (like tables, spreadsheets, and 
+   databases). 
+
+(4)Full Form:>
+
+  Pandas comes from "Panel Data", which means data that includes both rows and columns (like a table).
+
+Main Features=>
+===============
+
+(i)Fast and easy data handling
+
+(ii)Load data from CSV, Excel, SQL, JSON, etc.
+
+(iii)Filter, sort, and group data easily.
+
+Two main data structures:=>
+==========================
+
+Series=>
+========
+ 
+A series is a one-dimensional (like a list or column)
+
+DataFrame=>
+===========
+
+ A DataFrame is a two-dimensional, tabular data structure with rows and columns (like an Excel sheet)
+
+Method and property:
+====================
+
+series and dataframe=>
+----------------------
+
+(1) head(): 
+
+Return the first n  elements from the series . Useful for quickly viewing the beigining of data.
+
+(2) tail(): 
+
+Return the last n  elements from the series helps to the end of the series.
+
+(3) size:
+
+Return the total number of elements in the series.
+
+(4) shape:
+
+Return the shape of the series as a tuple showing the number of elements.
+
+(5) index:
+
+Provides the index (label) of the series .Useful to understand how the data is labeled
+
+(6)sort index():
+
+ sort the series based on the index labels 
+
+(7)values:
+
+Returns the actual data in the series 
+
+(8)count():
+
+Return the count of an array elements.
+
+(9)value_count():
+
+Return the count of unique values in the series . Useful for frequency.
+
+(10)sum():
+
+ calculate the total sum of all values in the series.
+
+(11)mean():
+
+Calculates the average (arithmetic mean) of the series values.
+
+(12)max():
+
+Return the maximum or minimum values from the series respectively.
+
+(13)sort_values():
+
+Sort the series based on its values , either in ascending or descending order
+
+(14)apply(func):
+
+Applies a custom function to each element in the series . Useful for elementwise operatoers
+
+(15)map():
+
+maps each value using a function  or dictionary . Good for transforming or replacing values.
+
+(16) isnull():
+
+Identifies missing (NaN) values is the series and returns a series of boolean values.
+
+(17) notnull():
+
+Opposite of null(): identifies non missing in the series and return boolean values.
+
+method of dataframe=>
+=====================
+
+(18) loc():
+
+Loc is a label based indexer used to select rows and columns by their labels.
+
+(19) iloc():
+
+Iloc is the integer-location base indexer.
+
+(20) columns:
+
+Return a list of all column names from the dataframe.
+
+(21) drop():
+
+Removes speafied rows or columns from the DataFrame.
+
+(22)fillna():
+
+Fils missing values (NaN) with a given value.
+
+(23)groupby():
+
+Group rows by values in a column, then applies a function (like,sum,mean etc).
+
+(24)rename():
+
+Renames columns or row index labels.
+
+
+
+
+
+
+ 

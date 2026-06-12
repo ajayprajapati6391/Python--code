@@ -1,0 +1,65 @@
+Function in python:
+===================
+
+1)Function is a set of valid instruction which perform some specific task.
+
+2) With the help of "def" keyword we can create a function in python.
+
+ Example=>
+   
+   def sayhi():
+      
+      print("Hi I am fuction")
+   
+  def sayhello():
+   
+     print("Hi I am also function")   
+
+ Types of function=>
+ ===================
+
+  1) No Argument No Return
+
+  2) Yes Argumant No Return
+ 
+  3) No Argument Yes Return
+
+  4) Yes Argument Yes Return
+
+ Types of Argument=>
+ ===================
+
+  1) Positional Arguments
+
+  2) Keyword Arguments
+
+  3) Default Arguments
+
+  4) Variable-length Arguments
+
+ !) Positional Argument:
+    ====================
+
+   These are the most common type of arguments .They are passed to a function
+   
+   based on their position in the function call.
+
+ !!) Keyword Arguments=>
+     ===================
+
+    These are identified by their parameter name. They allow you to pass
+
+    argument to a function using the parameter name.
+
+ !!!) Default Arguments=>
+      ===================
+
+     Default arguments have a default value specified in fuction definition .
+
+     If no value is provide when the function is called , the default value is used
+
+!!!!) Variable-length=>
+      =================
+
+      This allow you to pass a variable number of Positional arguments to a function    
+ 

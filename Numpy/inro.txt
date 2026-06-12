@@ -1,0 +1,21 @@
+Pip=>
+=====
+  
+  1) It simplifies the process of installing , upgrading and uninstalling python pakages.
+
+  2) With pip user can access and manage libraries from the python package 
+
+     How to install Numpy ?
+
+     pip install numpy
+
+ 3) It provides support for large multi-dimensional array and matrices.
+
+ 4) Numpy was create by Travis Oliphant in 2005.
+
+ 5) The name "Numpy" stands for Numerical python , which focus on numerical operations.
+
+ 6) Numpy offer an array which more efficient than traditional python List . Its array 
+
+     operation can be up to 50 times faster due to its implementation in c
+    

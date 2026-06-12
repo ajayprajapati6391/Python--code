@@ -1,0 +1,23 @@
+List in Python=>
+===========
+1) List are used to store multiple value in a single variable.
+
+2) Item of list enclosed within a squre braces [ ] .
+ 
+ syntax : [value,value,.........]
+
+ for example .. [10,20,30,.....] 
+
+3) It allows to store duplicate item.
+
+4) Items of list are ordered .
+
+5) Items of list are changed .
+
+ Example :
+
+  st=[10,20,30,40]
+ 
+  print(st,type(st))
+
+ 

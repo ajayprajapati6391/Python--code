@@ -1,0 +1,593 @@
+Introduction of Python:
+===============
+ 1) Python is functional oriented and object oriented, high level Programming language
+
+ 2) Python developed by "Guido van Rossun".
+
+ 3) Python name was selected from TV shows. The complete monty Pythons circus
+
+ 4) Python in plateform independent language
+
+ 5) Python is dynamically independent language
+ 
+      Ex : a=10,   6=10.23
+
+ 6) Python is Case Sensitive language.
+
+ 7) Python support exception handling
+
+   IDLE => Integrated development and learing enviosinment.
+
+Fisut Program:
+=========
+
+1st  way:
+---------
+ 1) Open IDLE
+
+  write some code:
+
+   >>>a= 10
+   >>>b=20
+   >>> c = a+b
+   >>>c
+   >>>print(c)
+
+2nd may may:
+---------------
+
+ 1) Open IDLE
+ 2) Ctrl + N for new file
+
+   write some code
+    
+    a=10
+    b=20
+    c=a+b
+  print(c)
+
+ 3) Save above file in particular location where you want. ( with  .py extension)
+
+ 4) Go to run menu and click onrun module
+     
+     or
+    F5
+
+ Date type , Variable and constant:
+ ======================
+
+    int =10
+
+    int = data type
+
+    a = variable
+
+    10= literals (value)
+
+ Variable;
+ ======
+
+ 1) Variable is the name of memory location
+
+ 2) Variable is a Container which holds user value.
+
+     Literals = Actual value.
+
+  Data Type :
+  =======
+
+   Basic Types  - int , float , bool
+
+  Sequential Type - string, list, tuple, set
+
+  Note!
+  ====
+
+     int a = 10  → invalid syntax.
+
+   Root Cause:-
+   ========
+
+ 1) Python is a Dynamically typed language
+
+    * No need to specific the data type (type of variable) 
+
+    * Type of variable which is based on  pointed value.
+
+ Example:-
+ ======
+ 
+  a=10
+
+  print (type ,(a))
+
+  b=12.23
+
+  print (b)
+
+  print (type ,(b))
+
+  c= False
+
+  print (c)
+
+  print (type ,(c))
+
+  type( ) ==> type() function returns. the type of the variable.
+
+  Example :-
+  ======
+
+  a="Python"
+
+  print (a, type (a)).
+
+  b= "p"
+
+  print (b, type (b))
+
+  c = 'Python'
+
+  print (c, tythe (c))
+
+ d='p'
+
+ print (d. type (d))
+
+ Example:-
+ ======
+
+  a = [10, 20, 20 ,40,10]  # [10, 20, 20 ,40,10]  list
+
+     print(a,type(a))
+
+  b= (10,20,30,40, 10)  # (10,20,30,40,10) tuple 
+
+    print(b,type(b))
+
+ c= {10, 20, 30, 10}  # Set
+
+  print(c, type(c))
+
+ d={ "sid" : 101 ,"sname" : "Jack"} # dict
+
+  NOTE:-
+  =====
+    In Python we  can comment  with # Symbol.
+
+ Operator==>>
+ ==========
+
+    i)Arithmetic operator::
+
+      Example:
+      ---------
+     a=10
+     b=2
+
+    print(a+b) # 12
+
+    print (a-b) # 5
+
+    print (a*b) # 20
+
+    print(a/b) # 5.0
+    
+   print(a%b) # 0
+
+  Example:
+  ======
+    a=10
+    b=2
+    print(a**b) # 100
+
+   print (a / / b) # 5
+
+ Example 3:
+ =======
+
+  print (7//2) # 3 floor
+
+  print(-7//2) # -4
+
+ ii) Relational operaton >
+
+   a=10
+   b = 2
+   c = 5
+   d = 10
+
+  print (a > b) # True
+
+  print (b > c) # False
+
+  print (a < b) # False
+
+ print (b < c)  # True
+
+ print (a >= b) True
+
+ print (a >= d) 
+
+ print (a <= b) 
+
+ print (a==d)  # True
+
+ print (a != d) # False 
+ 
+ LOGICAL OPERATOR:-
+
+  Logical AND = and in Python
+
+  Logical OR  = or in Python
+
+ Logical Not  = not in Python
+
+ Examples:
+ ----------
+ AND
+ ===
+
+ print (True and False) # False
+
+ print (Fales and True) # False 
+
+
+ OR
+ ==
+
+ print (True or False) # True
+
+ print (Fales or True) # True 
+
+ print(False and False) # False
+
+ print(True and True ) # True
+
+ NOT
+ ====
+ 
+   print ( not False) # True
+
+   print (not True) # False 
+
+ MEMBERSHIP OPERATOR :
+ =================
+
+  1>IN   2> NOT IN
+
+  print ( "P" in Python) # True
+
+  print ( "x" in Python) # False
+
+  print ( "P" not in Python) # False
+
+  print ( "x" not in Python) # True
+
+  print ( 10 in [10,20,30]) # True
+  
+  print (100 not in [10,20,30] ) # True
+
+  IDENTITY OPERATOR:
+  ==============
+
+   a=10
+
+   b=20
+
+   c=10
+
+  print (id (0))
+
+  print (is (6))
+
+  print ( id(c))
+
+  print (a is b)  # False
+
+  print (a is c) # True
+
+  print (a is not b)  # True
+
+  print (a is not c) # False
+
+ Program = Sum of two number.
+ =====================
+
+  a= int (input ("Enter the firut number "))
+
+  b= int(input ("Enter the second number"))
+
+    c= a+b
+
+  print ("sum of", a, "and", b, "is", c)
+
+ print ("sum of {0} and {1} is {2} ".format (a,b,c))
+
+ Simple  Interest:
+ ===========
+
+  p=int(input("Enter the principal amount:"))
+  r=float(input("Enter the rate:"))
+  t=int(input("Enter the time"))
+  si=(p*r*t)/(100*12)
+  print("Simple intrest:",si)
+
+  Two number swape:
+  =============
+
+   num1=int(input("Ener first number:"))
+   num2=int(input("Enter the secnd number:"))
+   num1=num1+num2
+   num2=num1-num2
+   num1=num1-num2
+   print("a={0},b{1}".format(num1,num2))
+
+
+ Control Statement:
+ =============
+   i) Conditional control statement=>
+
+        if, if else, Nested if else , if elif else.
+
+  ii) Looping control statement=>
+    
+       for, while.
+
+  iii) Unconditional=>
+  
+      break, Continue, Pass.
+
+  i) Conditional control statement=>
+
+ 
+  (1)    if:
+       ==
+
+      a=int(input("Enter the number"))
+      
+           if(a>=60):
+       
+              a-=20
+         
+              print("welcome")
+      
+      print(a)
+
+  (2)    if else:
+         ====
+
+    (1)  Even or Odd number program
+   
+          num=int(input("Enter the number"))
+             
+             if(num%2==0):
+  
+                 print("Even")
+
+             else:
+                 
+                  print("Odd")
+
+  (2)  Buzz number
+
+       num=int(input("Enter the number"))
+  
+          if(num%7==0 or num%10==7):
+              
+              print("Buzz number")
+
+          else:
+
+              print("Not buzz number")
+ 
+   (3) Positive or negative program
+
+           num=int (input("Enter the number"))
+
+               if(num > 0):
+                  print("Positive number")
+
+               else:
+              
+                    print("Not positive number")
+
+   (3) Nested if else:
+        =========
+
+           age=int(input("Enter the age"))
+            
+               if(age >= 18):
+                   
+                    nation=input("Are you Indian ? Press y if it is less")
+
+                      if( nation =="Y" or nation == "y"):
+                         
+                        vid=input("Have you voter id ?  Press y if . it is less")
+                             
+                            if(vid == "y" or vid == "Y"):
+
+                                print("you are eligible to voting")
+                 
+                            else: 
+ 
+                                 print("not eligible no voter id")
+
+                       else:
+       
+                           print("not eligible for you are not indian")
+
+               else:
+                     
+                    print("not eligible because less age")
+
+   (4) Ladder if else:
+       ==========  
+
+     Write a program and take three subject number fint its percentage.
+
+     s1=int(input("Enter the first subject no ."))
+                         
+     s2=int(input("Enter the first subject no ."))
+
+     s3=int(input("Enter the first subject no ."))
+
+         avg=(s1+s2+s3)//3
+
+     if(avg >= 60):
+
+         print("First division")
+
+     elif(avg >= 45):
+
+       print("Second division")
+
+    elif(avg >= 33):
+
+       print("Third division")   
+
+    else:
+ 
+       print("Fail")
+
+  ii) Looping Statement:
+      =============
+
+     (1) For loop:
+          ---------
+          case 1:
+
+                  for i in range (1,6):
+                      
+                      print(i,end=" ") # 1 , 2 , 3 , 4 , 5
+
+        case 2:
+
+                  for i in range (1,6,2):
+                      
+                      print(i,end=" ") # 1 , 3  , 5
+
+        case 3:
+
+                  for i in range (5,0,-1):
+                      
+                      print(i,end=" ") # 5 , 4 , 3 , 2 , 1
+
+    Example:
+    ======
+ 
+      Print table :
+      ------------
+       
+          num=int(input("Enter the number"))
+          
+              for i in range (1,11):
+
+                 print(num*i)
+    
+      NOTE:
+      -------
+           
+              num=int(input("Enter the number"))
+ 
+                 for i in range (1,11,1):
+
+                    print(f"{num}*{i}={num*i}")
+
+    (i) f" " ,This is a f.string (formatted string literal), in introduced in python.
+
+    (ii) It allow you to embed variable or expression inside a string using curly braces { }
+
+  (2) Nested for loop:
+       -----------------
+
+     Ex :   (i) # 1 2 3 4
+                 # 1 2 3 4
+                 # 1 2 3 4
+                 # 1 2 3 4
+
+        for i in range(1,5):
+    
+            for j in range(1,5):
+        
+                print(j,end=" ")
+    
+            print()
+ 
+   (3) While Loop:
+        -------------
+
+        (i)   i=1
+             
+           while(i <= 5):
+        
+             print(i,end=" ")   # 1 ,2 ,3 ,4 ,5
+  
+               i=i+1
+ 
+       (ii) Table:
+  
+            num=int(input("Enter the number"))
+           
+             i=1
+          
+             while(i <= 10):
+
+                print(i*num) 
+ 
+                  i=i+1
+  
+     (iii) Reverse :
+
+           num=int(input("Enter the number"))
+
+             rev=0
+             
+             while(num != 0):
+  
+                num=num // 10
+
+                r=num % 10
+
+                rev= rev*10+r
+    
+            print("Reverse ",rev)
+
+     (iv) Sum of reverse:
+
+             num=int(input("Enter the number."))
+
+                sum=0
+ 
+                while(num != 0):
+
+                    r=num % 10                    
+
+                    num=num // 10
+
+                   sum=sum+r
+
+               print("Sum of reverse " ,sum) 
+
+   (iii) Unconditional Statement:
+         =================
+
+       Break & Continue:
+       --------------------
+
+        for i in range(1,11):
+   
+           if(i%2==0):
+        
+               continue
+    
+           elif(i==9):
+      
+              break
+    
+         else:
+        
+              print(i)    
+
+  
+  

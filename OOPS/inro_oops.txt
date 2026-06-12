@@ -1,0 +1,138 @@
+ 
+Question <> Difference between object based and object oriented.
+
+(1)Object Based=>
+
+ => Support objects (data encapsulation)
+
+ => Does not support features like inheritance and polymorphism.
+
+ => Mainly used for organizing code using object, but lacks full oop concepts.
+
+(2) Object oriend Programing language
+
+ =>Support object + full oop features.
+
+ => Encapsulation (data hidding)
+
+ => Inheritance (reusing and extending classes)
+
+ => Polymorphism (different forms of the Same function/class)
+
+ => Abstraction (hidding implementation details)
+
+Question <> Difference between Function and Method.
+
+Function=>
+==========
+
+(1) Independent and not tied to any object or class. 
+
+(2) Called by It name
+
+Method=>
+==========
+
+(1)Belongs to a class or object and is defined within it
+
+(2) Called on object using dot notation
+
+Principale of OOPS=>
+====================
+
+ Four main principles of cop.
+
+(1) Encapsulation:
+------------------
+
+  Wrapping data and method together into a single unit.
+
+(2) Abstraction:
+----------------
+
+ Hiding implementation deatils and showing only the essential features.
+
+(3) Inheritance:
+---------------
+
+ One class can inherit properties and behaviors of another class.
+
+(4) Polymorphism:
+-----------------
+
+ A single function (method behaves differently based on the context)
+
+Class=>
+=======
+
+(1) A class is buleprint
+
+(2) Class is a logical description.
+
+Object=>
+========
+
+(1) An object has state, behaviour and identify 
+
+(2) An object is a physical representation of a class
+
+ Object oriented=>
+
+
+Constructor=>
+=============
+
+(1) A constructor is a special method in Python that is automatically called when an object is created from a 
+class.
+
+(2) The constructor method is always named __init__().
+
+(3) You don’t call the constructor manually — it runs automatically when you create an object.
+
+(4) A constructor does not return anything — it must return None.
+
+(5) It is used to initialize the object’s attributes (variables) when the object is created.
+
+Types of constructor=>
+======================
+
+(1) Default Constructor => A constructor that does not accept any parameters (except self).
+
+ Used to initialize objects without passing any values. 
+
+(2) Parameterized Constructor => A constructor that takes parameters to initialize object attributes with 
+  specific values.
+ 
+  Used when you want to assign different values to different objects.
+
+ Inheritance in python=>
+ =======================
+
+ Inheritance allow one class (derived class) to inherit properties and behaviors (data member and member function)
+
+from another class (base class) .This properties code resuability and establish a relation between
+ 
+ classes
+
+Types of inheritance=>
+======================
+
+(1) Single inheritance=>
+========================
+
+A class inherits from one super class .This the most common form of inheritance
+
+(2) Multi level inheritance=>
+==========================
+
+A class can inherit from another class which in turn inherit from another class
+
+(3) Hierarchical Inheritance=>
+==============================
+
+Multiple classes inherit from a single super class
+
+(4)Multiple Inheritance=>
+=========================
+
+One or more than one parent and single child inherit it is known as Multiple inheritance.

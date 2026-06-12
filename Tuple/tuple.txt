@@ -1,0 +1,18 @@
+Tuple=>
+======
+
+1) In ptyhon a tuple is a data structure that allows you to store and organize a collection of items .
+
+2) Tuple items are ordered ,non changeable ,and allow duplicate values.
+
+3) Tuples are mutable ,meaning you can't change their items.
+
+4) Element of tuple enclosed within a round ( ) bracket.
+
+  for example->
+    (element 1,element 2,........)
+
+  x=(10,20,30,40)
+  print(x,type(x))
+
+  y=(10,20,30) #  object does not support item assignment.

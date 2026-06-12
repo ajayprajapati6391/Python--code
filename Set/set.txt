@@ -1,0 +1,33 @@
+Set=>
+====
+
+1) In python ,a set is a collection of unordered ,mutable (changable) element.
+
+2) Element of set enclosed within curly bracket { }.
+
+3) Not allow to store duplicate elements.
+
+  for example {element 1, element 2,......}
+
+Mutable: Object whose state can be modified after creation are called mutable . 
+  
+   Examples of mutable object in python include list,dictionaries and sets.
+
+Immutable: Objects whose state can't be modified after creation are called immutable 
+  
+  Once  on immutable object is created , its content can't be changed.
+
+Example of iimutable objects in Python include integers , floats, string ,tuple
+
+Note:
+====
+
+ Python set user hashing to store its values.
+
+ Ex--
+
+ s=eval(input("Enter the set:"))
+ print(s,type(s))
+
+ for n in s:
+   print(n)

@@ -1,0 +1,19 @@
+Dictionary=>
+=========
+
+1) A dictionary is a built-in collection datatype in Python used to store data in key–value pairs.
+
+2) Key: unique identifier (must be immutable type like str, int, tuple).
+
+3) Value: data associated with the key (can be of any type). 
+
+4) Keys cannot be duplicated (latest value will overwrite).
+
+5) Values can be duplicated.
+
+ Ex __
+         y={"id":101,"name":"Jack"}
+
+         print(y,type(y))
+
+      
